@@ -32,4 +32,8 @@ class Solution:
                 left+=1
             right+=1
         return nums
+nums=[0,1,0,3,12]
+s=Solution()
+print(s.moveZeroes(nums))
+
     

@@ -13,3 +13,6 @@ class Solution:
                 count = 0
            
         return maX_
+nums = [1,1,0,1,1,1]
+solution = Solution()
+print(solution.findMaxConsecutiveOnes(nums))

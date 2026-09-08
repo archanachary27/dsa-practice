@@ -21,4 +21,10 @@ class Solution:
                left+=1
                nums[left]=nums[right]
         return left+1
+nums=[0,0,1,1,1,2,2,3,3,4]
+s=Solution()
+k=s.removeDuplicates(nums)
+print(k)
+print(nums[:k])
+
             
