@@ -39,5 +39,11 @@ class Solution:
         if second_largest == float('-inf'):
             return -1   
         return second_largest
+nums=[4, 2, 7, 1, 3]
+solution = Solution()
+result = solution.secondlargestElement(nums)
+if result != -1:
+    print(f"Second largest element is: {result}")
+
 
         
